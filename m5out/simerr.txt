@@ -1,0 +1,7 @@
+gem5 Simulator System.  https://www.gem5.org
+
+gem5 version 24.0.0
+gem5 started Aug 26 2026 19:34:12
+
+warn: The cache hierarchy configuration uses default parameters for unspecified options.
+warn: Simulation is running in SE mode; full-system devices are not instantiated.

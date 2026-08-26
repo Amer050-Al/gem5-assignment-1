@@ -1,0 +1,16 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 24.0.0
+gem5 compiled Aug 26 2026 19:21:44
+gem5 started Aug 26 2026 19:34:12
+gem5 executing on ubuntu, pid 18427
+command line: build/X86/gem5.opt configs/learning_gem5/part1/simple.py
+
+Global frequency set at 1000000000000 ticks per second
+
+Beginning simulation!
+
+Hello world!
+
+Exiting @ tick 21456000 because exiting with last active thread context

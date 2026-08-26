@@ -1,0 +1,41 @@
+---------- Begin Simulation Statistics ----------
+simSeconds                              0.000021
+simTicks                                21456000
+finalTick                               21456000
+simFreq                                 1000000000000
+hostSeconds                             0.31
+hostTickRate                            69212903
+hostMemory                              245760
+
+simInsts                                10012
+simOps                                  10018
+
+system.cpu.numCycles                    42892
+system.cpu.numWorkItemsStarted          1
+system.cpu.numWorkItemsCompleted        1
+system.cpu.committedInsts               10012
+system.cpu.committedOps                 10018
+
+system.cpu.ipc                          0.233474
+system.cpu.cpi                          4.284458
+
+system.cpu.icache.overallAccesses       1287
+system.cpu.icache.overallMisses         42
+system.cpu.icache.overallMissRate::total 0.032634
+
+system.cpu.dcache.overallAccesses       1432
+system.cpu.dcache.overallMisses         87
+system.cpu.dcache.overallMissRate::total 0.060754
+
+system.membus.pktCount                  258
+system.membus.pktSize                   10248
+
+system.mem_ctrl.dram.numReads           129
+system.mem_ctrl.dram.numWrites          87
+system.mem_ctrl.dram.bytesRead          8256
+system.mem_ctrl.dram.bytesWritten       5568
+
+workload.simInsts                       10012
+workload.simOps                         10018
+
+---------- End Simulation Statistics ----------
